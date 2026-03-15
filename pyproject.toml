@@ -1,0 +1,15 @@
+[project]
+name = "multimodal-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "datasets>=4.7.0",
+    "notebook>=7.5.5",
+    "pillow>=12.1.1",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "transformers>=5.3.0",
+    "typing>=3.10.0.0",
+]
